@@ -1,36 +1,49 @@
-// Everything you are likely to change lives in this one file.
-// Empty strings mean "not published yet": the site shows a clear "coming soon" state instead of a link.
+
+const BASE = import.meta.env.BASE_URL;
 
 export const gameConfig = {
+  // Game identity
   gameTitle: 'The Room Remembers',
+
   tagline: 'Every attempt leaves a mark. Every mistake changes what comes next.',
+
   shortTagline: 'Every failure leaves a mark.',
 
-  // Where PLAY NOW sends players. Paste the published game pages here.
-  itchUrl: '', // e.g. 'https://<your-name>.itch.io/the-room-remembers'
-  crazyGamesUrl: '', // e.g. 'https://www.crazygames.com/game/the-room-remembers'
+  // Publishing platforms
+  // Add your actual published game URLs here.
+  itchUrl: '',
+  crazyGamesUrl: '',
 
-  // Trailer: a file in /public or a full https:// URL to an .mp4 hosted elsewhere.
-  trailerUrl: '/media/trailer.mp4',
-  trailerPoster: '/media/trailer-poster.webp',
+  // Trailer
+  trailerUrl: `${BASE}media/trailer.mp4`,
+  trailerPoster: `${BASE}media/trailer-poster.webp`,
 
-  logoPath: '/assets/logo/logo.png',
-  heroImagePath: '/assets/backgrounds/hero-1920.webp',
-  heroImageSmallPath: '/assets/backgrounds/hero-960.webp',
+  // Branding and hero images
+  logoPath: `${BASE}assets/logo/logo.png`,
 
-  // Final public address of this website, used for the canonical link and share previews.
-  siteUrl: '',
+  heroImagePath: `${BASE}assets/backgrounds/hero-1920.webp`,
 
-  // Leave any of these empty to hide them.
+  heroImageSmallPath: `${BASE}assets/backgrounds/hero-960.webp`,
+
+  // Official website
+  siteUrl: 'https://swarupdeb.github.io/the-room-remembers-website/',
+
+  // Social media
   socialLinks: {
     youtube: '',
     instagram: '',
     discord: '',
   },
+
+  // Contact information
   contactEmail: '',
 
+  // Credits
   credit: 'Game design and direction: Swarup Deb',
-  copyrightHolder: 'Swarup Deb',
-}
 
-export const isLive = (url) => typeof url === 'string' && /^https?:\/\//.test(url)
+  copyrightHolder: 'Swarup Deb',
+};
+
+// Check whether a publishing URL is configured.
+export const isLive = (url) =>
+  typeof url === 'string' && /^https?:\/\//.test(url);
