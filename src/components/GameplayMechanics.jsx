@@ -66,7 +66,7 @@ export default function GameplayMechanics() {
       <div className="grid-bg pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
       <div className="relative mx-auto max-w-6xl">
         <SectionHead kicker="How it plays" title={<span id="gameplay-title">YOUR PAST IS YOUR TOOL</span>}>
-          Every clip below is the real game, recorded from levels the automated solver finished.
+          Every clip below is real footage, recorded straight from inside the rooms.
         </SectionHead>
         <ol className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {mechanics.map((m, i) => (
