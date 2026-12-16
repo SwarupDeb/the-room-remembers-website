@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/the-room-remembers-website/',
+  base: '/the-room-remembers/',
   build: { target: 'es2020', assetsInlineLimit: 0, assetsDir: 'build' },
 })
