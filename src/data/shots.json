@@ -1,0 +1,114 @@
+[
+ {
+  "src": "/assets/screenshots/desync-combo-dune-gate-1600.webp",
+  "srcSmall": "/assets/screenshots/desync-combo-dune-gate-800.webp",
+  "alt": "A DESYNC Echo destroys a Sentinel in Dune Gate: KABOOM! with a 5-hit Echo combo",
+  "world": "The Sands of Ra",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/anchor-scar-bell-garden-1600.webp",
+  "srcSmall": "/assets/screenshots/anchor-scar-bell-garden-800.webp",
+  "alt": "Meeting the Echo on a Fault Line forms an Anchor scar in Bell Garden",
+  "world": "The Sakura Shrine",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/sentinels-wake-mainspring-1600.webp",
+  "srcSmall": "/assets/screenshots/sentinels-wake-mainspring-800.webp",
+  "alt": "Sentinels wake three seconds into the loop in Mainspring",
+  "world": "The Clockwork Eclipse",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/parry-1600.webp",
+  "srcSmall": "/assets/screenshots/parry-800.webp",
+  "alt": "A parry stuns a Sentinel in The Watch",
+  "world": "The Red Watch",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/desync-garden-1600.webp",
+  "srcSmall": "/assets/screenshots/desync-garden-800.webp",
+  "alt": "A DESYNC Echo takes down a Sentinel in Bell Garden",
+  "world": "The Sakura Shrine",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/ice-aurora-vault-1600.webp",
+  "srcSmall": "/assets/screenshots/ice-aurora-vault-800.webp",
+  "alt": "A kill on the ice of Aurora Vault",
+  "world": "The Frozen Halls",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/tide-altar-1600.webp",
+  "srcSmall": "/assets/screenshots/tide-altar-800.webp",
+  "alt": "A Sentinel falls in a flooded temple room",
+  "world": "The Sunken Temple",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/portrait-gallery-1600.webp",
+  "srcSmall": "/assets/screenshots/portrait-gallery-800.webp",
+  "alt": "Portrait Gallery in the Haunted Manor",
+  "world": "The Haunted Manor",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/chainworks-forge-1600.webp",
+  "srcSmall": "/assets/screenshots/chainworks-forge-800.webp",
+  "alt": "Chainworks in the Molten Forge",
+  "world": "The Molten Forge",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/first-watcher-ko-1600.webp",
+  "srcSmall": "/assets/screenshots/first-watcher-ko-800.webp",
+  "alt": "The First Watcher goes down: K.O.!!",
+  "world": "The First Room",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/echo-replay-bell-garden-1600.webp",
+  "srcSmall": "/assets/screenshots/echo-replay-bell-garden-800.webp",
+  "alt": "The Echo replays the recorded path while the loop runs",
+  "world": "The Sakura Shrine",
+  "w": 16,
+  "h": 9
+ },
+ {
+  "src": "/assets/screenshots/hud-recording-holo-alley-1600.webp",
+  "srcSmall": "/assets/screenshots/hud-recording-holo-alley-800.webp",
+  "alt": "Recording a 12-second path in Holo Alley, with the HUD showing the recording timer",
+  "world": "The Neon District",
+  "w": 16,
+  "h": 10
+ },
+ {
+  "src": "/assets/screenshots/tactical-map-1600.webp",
+  "srcSmall": "/assets/screenshots/tactical-map-800.webp",
+  "alt": "The tactical map lists every Sentinel, Warden and exit in the room",
+  "world": "The Haunted Manor",
+  "w": 16,
+  "h": 10
+ },
+ {
+  "src": "/assets/screenshots/abyssal-void-1600.webp",
+  "srcSmall": "/assets/screenshots/abyssal-void-800.webp",
+  "alt": "A combo in the Abyssal Void",
+  "world": "The Abyssal Void",
+  "w": 16,
+  "h": 9
+ }
+]
