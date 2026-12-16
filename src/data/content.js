@@ -109,7 +109,7 @@ export const features = [
   {
     icon: 'ShieldCheck',
     title: 'Every room is solvable',
-    text: 'Each generated room was played to the exit by an automated solver on all three difficulties before it shipped.',
+    text: 'Each generated room was played to the exit on all three difficulties before it shipped.',
   },
   {
     icon: 'Swords',
