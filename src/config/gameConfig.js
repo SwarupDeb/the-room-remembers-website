@@ -11,7 +11,7 @@ export const gameConfig = {
 
   // Publishing platforms
   // Add your actual published game URLs here.
-  itchUrl: '',
+  itchUrl: 'https://swarupdeb.itch.io/the-room-remembers',
   crazyGamesUrl: '',
 
   // Trailer
